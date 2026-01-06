@@ -1,0 +1,122 @@
+a simple PWA app made with react that will consume the backend , 
+
+MVP create the CRUD to create and fill the user profile using the chat structured instruction, UI with TailwindCSS and React hooks.
+
+Features:
+- User profile creation and editing
+- Chat interface for structured data input
+- Responsive design with TailwindCSS
+- React hooks for state management
+- Form validation and error handling
+- Persistent storage using localStorage
+- Loading states and error boundaries
+- Offline support capabilities
+- Push notification support
+- Service worker integration for PWA features
+- Responsive design for mobile devices
+- Accessibility features (ARIA labels, keyboard navigation)
+- Performance optimizations and lazy loading
+- Code splitting and bundle optimization
+- Testing with Jest and React Testing Library
+- Documentation and code comments
+- Environment-based configuration
+- Build automation with Webpack/Vite
+- Continuous integration and deployment setup
+- Error logging and monitoring
+- Security best practices
+- TypeScript type safety
+- Responsive design for all screen sizes
+- Cross-browser compatibility
+- Progressive enhancement techniques
+- SEO optimization
+- Analytics integration
+- Internationalization (i18n) support
+- Theme support (light/dark mode)
+- Responsive typography and layout
+- Performance monitoring and profiling
+- Accessibility compliance (WCAG standards)
+- Keyboard navigation testing
+- Screen reader compatibility
+- Mobile-first design approach
+- Touch-friendly interface
+- Gesture support for mobile devices
+- Responsive image handling
+- Optimized asset loading
+- Caching strategies for better performance
+- Progressive image loading
+- Lazy loading for non-critical resources
+- Image compression and optimization
+- Video optimization techniques
+- Font optimization and loading
+- Web Vitals optimization
+- Core Web Vitals monitoring
+- Page speed optimization
+- Resource hinting for faster loading
+- Preload critical resources
+- Prioritize above-the-fold content
+- Minimize critical request depth
+- Reduce render-blocking resources
+- Optimize CSS and JavaScript delivery
+- Implement efficient data fetching strategies
+- Use React.memo for component optimization
+- Implement proper cleanup in useEffect hooks
+- Monitor and optimize bundle size
+- Use React.lazy for code splitting
+- Implement suspense for loading states
+- Implement error boundaries for graceful error handling
+- Implement proper logging and debugging tools
+- Set up performance monitoring with tools like Lighthouse or Web Vitals
+- Implement analytics for user behavior tracking
+- Implement feature flags for gradual rollouts
+- Implement dark mode toggle with localStorage persistence
+- Implement responsive design for all device sizes
+- Implement proper form accessibility and validation
+- Implement keyboard navigation throughout the application
+- Implement proper focus management for keyboard users
+- Implement ARIA live regions for dynamic content updates
+- Implement proper semantic HTML structure
+- Implement proper heading hierarchy for accessibility
+- Implement proper landmark roles for screen readers
+- Implement skip-to-content links for keyboard users
+- Implement proper form labeling and error messages
+- Implement keyboard shortcuts for common actions
+- Implement proper focus indicators for interactive elements
+- Implement proper contrast ratios for text and backgrounds
+- Implement proper color vision deficiency simulation
+- Implement high contrast mode support
+- Implement reduced motion support for accessibility
+- Implement keyboard trap focus for modal dialogs
+- Implement proper tab navigation order
+- Implement skip navigation links for keyboard users
+- Implement proper focus management for dropdowns and menus
+- Implement keyboard shortcuts for navigation menus
+- Implement proper ARIA attributes for interactive components
+- Implement proper role attributes for semantic elements
+- Implement live region announcements for dynamic content
+- Implement focus management for accordions and collapsible sections
+- Implement proper keyboard navigation for carousels and sliders
+- Implement swipe gestures for touch devices
+- Implement touch-friendly navigation for mobile users
+- Implement proper touch target sizing for mobile devices
+- Implement pinch-to-zoom functionality where appropriate
+- Implement proper touch event handling for mobile devices
+- Implement responsive touch interactions for all components
+- Implement touch-friendly buttons and controls
+- Implement proper touch feedback for user interactions
+- Implement gesture recognition for complex touch interactions
+- Test touch interactions across different mobile devices and browsers
+- Ensure consistent touch behavior across iOS and Android platforms
+- Implement proper mobile viewport configuration
+- Test on real devices and emulators
+- Implement mobile-specific performance optimizations
+- Implement proper mobile browser compatibility testing
+- Implement progressive enhancement for older mobile browsers
+- Optimize for mobile network conditions (3G, 4G, 5G)
+- Implement mobile data usage optimization
+- Test on various mobile operating systems and versions
+- Implement mobile-specific error handling and fallbacks
+- Ensure proper mobile touch event delegation and handling
+- Implement mobile-specific loading strategies for better performance
+- Implement mobile-specific caching strategies
+- Test performance on low-end mobile devices
+- Implement mobile-specific offline capabilities        
